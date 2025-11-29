@@ -1,0 +1,85 @@
+# =============================
+# Python cache / temp files
+# =============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# =============================
+# Virtual environments
+# =============================
+.venv/
+venv/
+env/
+ENV/
+*.swp
+
+# =============================
+# OS / Editor files
+# =============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =============================
+# Jupyter Notebooks
+# =============================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# =============================
+# Large ML models / checkpoints
+# =============================
+# (We allow joblib + npy, but avoid huge BERT folders)
+*.bin
+*.pt
+*.h5
+*.ckpt
+*.tar.gz
+*.zip
+
+# Exclude transformer checkpoints if any
+notebooks/bert_tag_model/
+
+# =============================
+# Data files
+# =============================
+# Keep your small CSVs, but ignore large datasets if added later:
+*.parquet
+*.pickle
+*.pkl
+
+
+# =============================
+# Node / React (when we add frontend)
+# =============================
+node_modules/
+dist/
+build/
+*.map
+
+# =============================
+# FastAPI / Uvicorn
+# =============================
+*.db
+*.sqlite3
+
+# =============================
+# Model Artifacts (SELECTIVE)
+# =============================
+# Allow .joblib & .npy because they’re small and needed
+# BUT ignore temporary or debug files
+*.tmp
+*~$
+
+# =============================
+# Environment variables
+# =============================
+.env
+.env.*
