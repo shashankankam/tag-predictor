@@ -23,5 +23,3 @@ frontend/dist/
 
 # Env files (keep examples)
 *.env
-!frontend/.env.example
-!backend/.env.example
