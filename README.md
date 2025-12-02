@@ -83,7 +83,7 @@ LFS** because it exceeds GitHub's 100 MB limit.
 Make sure you have installed:
 
 -   **Python 3.9+**
--   **Node.js 18+ (preferably Node 22)**
+-   **Node.js 22**
 -   **Git LFS**
 
 ### Install Git LFS (required for model file)
@@ -210,17 +210,6 @@ Or point it to your hosted API:
 
 ------------------------------------------------------------------------
 
-# 📘 Future Enhancements (Optional)
-
--   Add tag confidence scores\
--   Display API latency\
--   Local history panel (stores past predictions)\
--   Deploy backend via Docker or Azure App Service\
--   Deploy frontend to Vercel or Netlify\
--   Improve UI with shadcn/ui components
-
-------------------------------------------------------------------------
-
 # 🙌 Acknowledgements
 
 This project was built as a full-stack learning + ML deployment
@@ -232,9 +221,3 @@ exercise, combining:
 -   TailwindCSS\
 -   Git LFS
 
-------------------------------------------------------------------------
-
-# 🎉 All Set!
-
-Your repository is now clean, production-ready, and easy for anyone to
-clone and run.
